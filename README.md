@@ -2,7 +2,7 @@
 
 **`Desenvolvedor backend`**
 
-Me chamo Victor Mateus, tenho 21 anos e sou pernambucano. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na UNIFAP-CE. Tenho foco no desenvolvimento backend, utilizando Java e Spring Boot para criar APIs e sistemas web.
+Me chamo Victor Mateus, tenho 21 anos e sou Natural do Ceará. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na UNIFAP-CE. Tenho foco no desenvolvimento backend, utilizando Java e Spring Boot para criar APIs e sistemas web.
 
 Sou apaixonado por tecnologia e estou constantemente aprimorando minhas habilidades em desenvolvimento de software, arquitetura backend e integração de sistemas. Busco evoluir como desenvolvedor backend, criando projetos práticos e adquirindo experiência para ingressar cada vez mais no mercado de tecnologia.
 
